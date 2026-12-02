@@ -23,6 +23,7 @@ The Sudoku board could be partially filled, where empty cells are filled with th
 ---
 ## Examples
 ```python
+Example 1:
 Input: board = 
 [["5","3",".",".","7",".",".",".","."]
 ,["6",".",".","1","9","5",".",".","."]
@@ -34,8 +35,8 @@ Input: board =
 ,[".",".",".","4","1","9",".",".","5"]
 ,[".",".",".",".","8",".",".","7","9"]]
 Output: true
-Example 2:
 
+Example 2:
 Input: board = 
 [["8","3",".",".","7",".",".",".","."]
 ,["6",".",".","1","9","5",".",".","."]
