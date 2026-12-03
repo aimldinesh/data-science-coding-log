@@ -31,6 +31,7 @@ Window positions:
  1  3 -1 -3  5 [3 6 7] → max = 7  
 
 ```
+
 ---
 
 ## 🚀 Approach : Monotonic Queue (Deque)
