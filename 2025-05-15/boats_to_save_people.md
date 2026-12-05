@@ -11,6 +11,7 @@
 ## ✅ Problem Statement
 - You are given an array people where people[i] is the weight of the i-th person, and an integer limit which is the maximum weight a boat can carry.Each boat carries at most two people at the same time, provided the sum of their weights is at most limit.
 - Return the minimum number of boats required to carry every person.
+  
 ### 🧾 Examples
 ```python
 Example 1:
