@@ -59,6 +59,7 @@ class Solution:
 - **Space**: O(1)
 
 ---
+
 ## 🥉 Approach 2: Brute Force (Using Index Checks)
 - 🔹 Idea
 - We will:
