@@ -76,6 +76,7 @@ This means the k-th missing number lies before or at this index.
 Why? Because:
    - At index right, missing numbers < k
    - We need exactly k, so we shift forward.
+     
 ---
 
 ## 💻 Code (Python)
