@@ -14,6 +14,7 @@
 - Return the minimum possible value of this largest sum.
 
 ### 🌰 Examples
+
 ```python
 Example 1:
 Input: nums = [7,2,5,10,8], k = 2  
