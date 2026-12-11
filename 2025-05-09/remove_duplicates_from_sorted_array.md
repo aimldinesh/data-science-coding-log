@@ -60,7 +60,8 @@ nums = [0, 1, 2, 3, 4, 2, 2, 3, 3, 4]
 return 5 ✅
 ```
 ---
-## ## 💡 Time and Space Complexity
+
+## 💡 Time and Space Complexity
 - **Time**: O(n log n)
 - **Space**: O(n), uses extra space
 
