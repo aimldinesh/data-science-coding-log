@@ -35,6 +35,8 @@ Output: [[2,2,2,2]]
 - We need to find all unique combinations of 4 numbers that sum up to a given target.
 - Sorting helps simplify duplicate handling and efficient pointer-based techniques.
 
+---
+
 ## 🚀 Approach 1 : Brute Force (Using 4 Loops)
 🔹 Steps:
   - Sort the array.
