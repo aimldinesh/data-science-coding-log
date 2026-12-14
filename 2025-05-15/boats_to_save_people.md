@@ -19,11 +19,13 @@
 Example 1:
 Input:people = [1, 2], limit = 3
 Output: 1
+
 Explanation: Both people can share one boat.
 
 Example 2:
 Input:people = [3, 2, 2, 1], limit = 3
 Output: 3
+
 Explanation:
    - One boat: 1 + 2
    - One boat: 2
