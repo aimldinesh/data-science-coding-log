@@ -33,6 +33,8 @@ Some examples of subtractive notation:
 - `CD` = 400 (500 - 100)
 - `CM` = 900 (1000 - 100)
 
+---
+
 ### 🧪 Example:
 ```python
 Input: s = "MCMXCIV"
