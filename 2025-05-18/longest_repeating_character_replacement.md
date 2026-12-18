@@ -46,6 +46,8 @@ s = "AABABBA",  k = 1
 Window "AABA" → maxf=3(A), replacements=4-3=1 ≤ k ✅ valid, length=4
 Window "ABAB" → maxf=2(A), replacements=4-2=2 > k ❌ invalid
 ```
+---
+
 📌 Approach
 
 1. For every starting index i, expand j rightward
