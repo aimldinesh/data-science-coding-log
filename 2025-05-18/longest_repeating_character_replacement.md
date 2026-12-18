@@ -31,6 +31,7 @@ Output: 4
 Explanation: Replace the third 'A' to get "AABBBBA", the longest is "BBBB".
 
 ```
+
 ---
 
 ## 🚀 Approach 1 : Brute Force + Frequency Count
