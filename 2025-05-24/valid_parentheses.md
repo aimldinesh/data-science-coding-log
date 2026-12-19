@@ -15,6 +15,8 @@
      - Open brackets are closed in the correct order.
      - Every closing bracket has a corresponding open bracket of the same type.
 
+---
+
 ### 🔍 Examples
 ```python
 
