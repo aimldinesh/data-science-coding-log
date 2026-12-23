@@ -31,6 +31,7 @@ Example 3:
 Input: arr = [0,10,5,2]
 Output: 1
 ```
+
 ---
 
 ## 🚀 My Approach: Binary Search
