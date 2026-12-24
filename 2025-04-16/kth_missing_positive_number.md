@@ -43,6 +43,7 @@ For any index i in arr:
 ```python
 missing_count = arr[i] - (i + 1)
 ```
+
 This tells us how many positive numbers are missing before arr[i].
 
 Example:
