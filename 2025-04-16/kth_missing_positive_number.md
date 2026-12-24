@@ -27,6 +27,7 @@ Output: 6
 
 Explanation: The missing positive integers are [5,6,7,...]. The 2nd missing positive integer is 6.
 ```
+
 ---
 
 ## 🚀 Approach: Binary Search Approach (Optimal)
