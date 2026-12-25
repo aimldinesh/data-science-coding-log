@@ -12,6 +12,7 @@
 - You are given an integer array `w` where `w[i]` represents the weight of the `i`-th index. You need to randomly pick an index based on the weights such that the probability of picking an index `i` is proportional to `w[i]`.
 
 ---
+
 ## Examples
 ```python
 Example 1:
