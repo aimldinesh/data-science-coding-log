@@ -21,6 +21,7 @@ Only the filled cells need to be validated according to the following rules:
 The Sudoku board could be partially filled, where empty cells are filled with the character `'.'`.
 
 ---
+
 ## Examples
 ```python
 Example 1:
