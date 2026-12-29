@@ -27,7 +27,6 @@ Example 2:
 Input: envelopes = [[1,1],[1,1],[1,1]]
 Output: 1
 ```
-
 ---
 
 ## 🚀 My Approach : Sorting + Longest Increasing Subsequence (LIS)
