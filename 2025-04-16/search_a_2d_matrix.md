@@ -17,8 +17,8 @@
 
 ## Examples
 ```python
-Example1:
 
+Example1:
 Input: matrix = [[1,3,5,7],[10,11,16,20],[23,30,34,60]], target = 3
 Output: true
 
