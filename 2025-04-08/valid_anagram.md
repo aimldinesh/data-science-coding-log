@@ -68,7 +68,9 @@ class Solution:
 
 ## 🔍 Example Walkthrough
 ```python
-nput:
+
+Input:
+
 s = "listen", t = "silent"
 
 Steps:
